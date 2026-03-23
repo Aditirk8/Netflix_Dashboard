@@ -37,3 +37,7 @@ With thousands of titles available, Netflix needs to balance its library between
 * Genre Trends: Documentaries are the leading genre, reflecting Netflix's successful pivot into high-quality original investigative and nature storytelling.
 * Regional Hubs: While the US remains the leader, the heatmap identifies significant production clusters in South Asia and Europe, justifying the need for localized content dubbing and subtitling.
 
+## Demo of the dashboard:
+https://github.com/Aditirk8/Netflix_Dashboard/blob/main/Snapshot_of_Netflix_dashboard.png
+
+
